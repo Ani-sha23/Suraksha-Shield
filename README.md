@@ -176,14 +176,6 @@ Suraksha Shield aims to:
 
 ---
 
-## Project Status
-
-**Current Status:** Prototype
-
-Suraksha Shield is an exploratory browser-based project focused on demonstrating how digital risk detection and awareness can be made more accessible to ordinary citizens.
-
----
-
 **Suraksha Shield — Detect. Protect. Educate.**
 
 *Building a safer digital India, one informed citizen at a time.*
