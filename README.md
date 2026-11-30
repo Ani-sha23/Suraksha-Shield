@@ -171,8 +171,6 @@ Suraksha Shield aims to:
 - Improve awareness of emerging digital threats.
 - Encourage safer online behaviour.
 - Help users recognize suspicious digital activities.
-- Reduce the likelihood of falling victim to common online scams.
-- Promote responsible digital participation across India.
 
 ---
 
