@@ -169,8 +169,6 @@ Our vision is to make digital safety more accessible to every citizen.
 Suraksha Shield aims to:
 
 - Improve awareness of emerging digital threats.
-- Encourage safer online behaviour.
-- Help users recognize suspicious digital activities.
 
 ---
 
