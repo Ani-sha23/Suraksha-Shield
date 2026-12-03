@@ -166,10 +166,6 @@ Suraksha Shield is designed for:
 
 Our vision is to make digital safety more accessible to every citizen.
 
-Suraksha Shield aims to:
-
-- Improve awareness of emerging digital threats.
-
 ---
 
 **Suraksha Shield — Detect. Protect. Educate.**
