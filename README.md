@@ -157,8 +157,6 @@ Suraksha Shield is designed for:
 - Students and young digital citizens
 - Senior citizens
 - Online banking and UPI users
-- Small businesses
-- Individuals with limited cybersecurity awareness
 
 ---
 
