@@ -153,9 +153,6 @@ The prototype follows a simple risk-assessment workflow:
 
 Suraksha Shield is designed for:
 
-- Ordinary internet users
-- Students and young digital citizens
-
 ---
 
 **Suraksha Shield — Detect. Protect. Educate.**
