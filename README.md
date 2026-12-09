@@ -144,8 +144,7 @@ The prototype follows a simple risk-assessment workflow:
 1. **User Input:** The user provides digital content or information for evaluation.
 2. **Risk Analysis:** The system examines available indicators associated with potential threats.
 3. **Risk Assessment:** Potential warning signs are evaluated.
-4. **Risk Classification:** The system communicates the identified risk level.
-5. **User Awareness:** The user receives understandable information to support safer digital decisions.
+4. **Risk Classification:** The system communicates the identified risk level
 
 ---
 
