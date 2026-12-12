@@ -141,7 +141,6 @@ Citizens may encounter these threats through:
 
 The prototype follows a simple risk-assessment workflow:
 
-1. **User Input:** The user provides digital content or information for evaluation.
 
 ---
 
