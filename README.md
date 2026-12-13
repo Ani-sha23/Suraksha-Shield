@@ -135,12 +135,6 @@ Citizens may encounter these threats through:
 - Pressure to share personal information
 - Inconsistent contact details
 
----
-
-## How It Works
-
-The prototype follows a simple risk-assessment workflow:
-
 
 ---
 
