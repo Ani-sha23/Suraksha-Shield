@@ -132,8 +132,7 @@ Citizens may encounter these threats through:
 - Unrealistic financial promises
 - Requests for advance payments
 - Unverified identities
-- Pressure to share personal information
-- Inconsistent contact details
+
 
 
 ---
