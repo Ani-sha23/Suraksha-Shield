@@ -130,10 +130,6 @@ Citizens may encounter these threats through:
 
 **Potential Warning Signs:**
 - Unrealistic financial promises
-- Requests for advance payments
-- Unverified identities
-
-
 
 ---
 
