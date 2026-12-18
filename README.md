@@ -128,8 +128,6 @@ Citizens may encounter these threats through:
 - Lottery and prize scams
 - Fraudulent customer support representatives
 
-**Potential Warning Signs:**
-- Unrealistic financial promises
 
 ---
 
