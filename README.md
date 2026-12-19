@@ -133,8 +133,6 @@ Citizens may encounter these threats through:
 
 ## Target Audience
 
-Suraksha Shield is designed for:
-
 ---
 
 **Suraksha Shield — Detect. Protect. Educate.**
