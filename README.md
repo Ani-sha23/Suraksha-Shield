@@ -125,8 +125,6 @@ Citizens may encounter these threats through:
 - Impersonation of government officials
 - Fraudulent job and internship offers
 - Fake investment opportunities
-- Lottery and prize scams
-- Fraudulent customer support representatives
 
 
 ---
