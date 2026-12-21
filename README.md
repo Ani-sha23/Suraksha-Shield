@@ -124,8 +124,6 @@ Citizens may encounter these threats through:
 - Fake social media profiles
 - Impersonation of government officials
 - Fraudulent job and internship offers
-- Fake investment opportunities
-
 
 ---
 
